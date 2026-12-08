@@ -13,3 +13,4 @@ xnoremap <silent> <C-c> :w !wl-copy<CR>
 " 启用快速注释快捷键插件
 packadd comment
 filetype plugin on
+
