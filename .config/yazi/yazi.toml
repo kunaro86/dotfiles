@@ -21,10 +21,21 @@ edit = [
     { run = 'code %s', orphan = true, desc = "VS Code" },
     { run = 'obsidian %s', orphan = true, desc = "Obsidian" },
 ]
+pdf = [
+    { run = 'xdg-open %s1', orphan = true, desc = "Default" },
+    { run = 'xournalpp %s1', orphan = true, desc = "Xopp" },
+]
+xopp = [
+    { run = 'xournalpp %s1', orphan = true, desc = "Xopp" },
+]
 
 [open]
 prepend_rules = [
     { mime = "text/*", use = "edit" },
+    { mime = "application/pdf", use = "pdf" },
+]
+rules = [
+    { url = "*.xopp", use = "xopp" },
 ]
 
 [plugin]
