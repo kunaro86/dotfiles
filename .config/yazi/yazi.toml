@@ -1,0 +1,45 @@
+[mgr]
+ratio = [1, 4, 3]
+sort_by = "extension"
+sort_sensitive = false
+sort_reverse = false
+sort_dir_first = true
+linemode = "btime"
+show_hidden = false
+show_symlink = true
+
+[preview]
+wrap = "yes"
+image_filter = "lanczos3"
+max_width = 2400
+max_height = 1600
+
+[opener]
+edit = [
+    { run = 'vim %s', block = true, desc = "Vim" },
+    { run = 'winc %s', orphan = true, desc = "Winc" },
+    { run = 'code %s', orphan = true, desc = "VS Code" },
+    { run = 'obsidian %s', orphan = true, desc = "Obsidian" },
+]
+
+[open]
+prepend_rules = [
+    { mime = "text/*", use = "edit" },
+]
+
+[plugin]
+prepend_preloaders = [
+  { mime = "{audio,video,image}/*", run = "center-media" },
+  { url = "/run/user/1000/gvfs/**/*", run = "noop" },
+  { url = "/run/media/USER_NAME/**/*", run = "noop" },
+]
+prepend_previewers = [
+  { mime = "{audio,video,image}/*", run = "center-media" },
+  { mime = "application/subrip", run = "center-media" },
+  { mime = "application/postscript", run = "center-media" },
+  { url = "*/", run = "folder" },
+  { url = "/run/user/1000/gvfs/**/*", run = "noop" },
+  { url = "/run/media/USER_NAME/**/*", run = "noop" },
+]
+[tasks]
+image_alloc = 104857600# = 1024*1024*100 = 100MB
