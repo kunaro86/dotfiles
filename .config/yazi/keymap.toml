@@ -194,7 +194,6 @@ keymap = [
   #================
   #重命名
   #================
-  { on = ["r"], run = "rename --cursor=before_ext", desc = "重命名文件或目录(光标在扩展名前)" },
   { on = ["R","r"], run = "rename --cursor=before_ext", desc = "重命名文件或目录(光标在扩展名前)" },
   { on = ["R","f"], run = "rename --empty=all", desc = "重命名文件并清空整个文件名" },
   { on = ["R","i"], run = "rename --cursor=start", desc = "重命名文件(光标在文件名开头)" },
