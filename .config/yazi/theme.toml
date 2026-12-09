@@ -150,6 +150,20 @@ hovered = { fg = "#f5c2e7", underline = true }
 on     = { fg = "#cdd6f4" }
 run    = { fg = "#cdd6f4" }
 footer = { fg = "#313244", bg = "#bac2de" }
+border = { fg = "#89b4fa" }
+
+# : Confirm [[[
+
+[confirm]
+border = { fg = "#89b4fa" }
+
+# : ]]]
+
+
+# : Spot [[[
+
+[spot]
+border = { fg = "#89b4fa" }
 
 # : ]]]
 
