@@ -17,3 +17,5 @@ alias qwen="cd ~/Downloads/Qwen3.5-4B-Q4 && GGML_CUDA_GRAPH_OPT=1 llama-server \
   -b 2048 \
   --jinja"
 alias dotgit="git --git-dir=$HOME/.dotfiles.git/ --work-tree=$HOME"
+alias y="yazi"
+alias fa="fastfetch"
